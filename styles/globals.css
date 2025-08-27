@@ -17,6 +17,19 @@
 }
 
 @layer base {
+    .light {
+        --bg-primary: theme(colors.blue.900);
+        --text-primary: theme(colors.white);
+        --bg-secondary: theme(colors.neutral.800);
+        --text-secondary: theme(colors.neutral.200);
+    }
+
+    .dark {
+        --bg-primary: theme(colors.neutral.900);
+        --text-primary: theme(colors.neutral.100);
+        --bg-secondary: theme(colors.neutral.800);
+        --text-secondary: theme(colors.neutral.300);
+    }
     h1 {
         @apply text-4xl font-bold tracking-tight sm:text-5xl;
     }
