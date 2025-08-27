@@ -29,11 +29,14 @@ export function Header() {
                     ))}
                 </ul>
             )}
+            <button className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 ml-auto lg:ml-0">
+                Button
+            </button>
             <Link
                 href="https://github.com/netlify-templates/next-platform-starter"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden lg:inline-flex lg:ml-auto"
+                className="hidden lg:inline-flex"
             >
                 <Image src={githubLogo} alt="GitHub logo" className="w-7" />
             </Link>
