@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import { Card } from 'components/card';
 import { ContextAlert } from 'components/context-alert';
@@ -30,9 +32,17 @@ export default function Page() {
                 <ContextAlert className="mb-6" />
                 <h1 className="mb-4">Netlify Platform Starter - Next.js</h1>
                 <p className="mb-6 text-lg">Get started with Next.js and Netlify in seconds.</p>
-                <Link href="https://docs.netlify.com/frameworks/next-js/overview/" className="btn btn-lg sm:min-w-64">
-                    Read the Docs
-                </Link>
+                <div className="flex gap-4">
+                    <Link href="https://docs.netlify.com/frameworks/next-js/overview/" className="btn btn-lg sm:min-w-64">
+                        Read the Docs
+                    </Link>
+                    <button 
+                        className="btn btn-lg" 
+                        onClick={() => alert('Random button clicked!')}
+                    >
+                        Random Button
+                    </button>
+                </div>
             </section>
             {!!ctx && (
                 <section className="flex flex-col gap-4">
